@@ -1,5 +1,5 @@
 import java.util.Arrays;
-public class H11 {
+public class H2_main {
     public static void main(String[] args){
         int n = 48889;
         int digits = 0;

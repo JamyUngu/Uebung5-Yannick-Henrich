@@ -1,5 +1,5 @@
 import java.util.Arrays;
-public class H10{
+public class H1_main{
     public static void main(String[] args){
         int [] myArray = {5, 6, 7, 10, 15, 20, 21, 34};
         int j = myArray.length - 1;
