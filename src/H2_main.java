@@ -1,48 +1,28 @@
-public class H2_main {
+import java.util.Arrays;
+public class H11 {
     public static void main(String[] args){
-    boolean x,y;
-    boolean a,b,c;
-    int input = 1;
+        int n = 48889;
+        int digits = 0;
+        int [] a = new int[9];
+        int speicher = n;
+        int Stelle = a.length - 1;
 
-    if (input == 10 || input == 11){
-        x = true;
-    }
-    else{
-        x = false;
-    }
-
-    if (input == 11 || input == 1){
-        y = true;
-    }
-    else{
-        y = false;
-    }
-
-    if(x == true && y == true){
-        a = true;
-        b = false;
-        c = false;
-    }
-    else if(x == true && y == false){
-        a = false;
-        b = true;
-        c = true;
-    }
-    else if(x == false && y == true){
-        a = false;
-        b = true;
-        c = false;
-    }
-    else{
-        a = false;
-        b = false;
-        c = true;
-    }
-
-    System.out.println(x);
-    System.out.println(y);
-    System.out.println(a);
-    System.out.println(b);
-    System.out.println(c);
+        if(speicher == 0){
+            digits = 1;
+        }
+        else if(Stelle >= 0 && speicher != 0){
+            while(speicher > 0){
+                a[Stelle] = speicher % 10;
+                Stelle--;
+                digits++;
+                speicher /= 10; // ist das gleiche wie n = n / 10;
+            }
+        }
+        else{
+            System.out.println("a ist voll");
+        }
+        System.out.println(n);
+        System.out.println(Arrays.toString(a));
+        System.out.println(digits);
     }
 }
